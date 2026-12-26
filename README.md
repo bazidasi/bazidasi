@@ -9,7 +9,7 @@ My work spans web, mobile, and desktop apps, clean UI/UX, AI-powered features, a
 - **[Kayumarz Launcher](https://github.com/bazidasi/kayumarz-launcher)** — An Android launcher built with Rust and Kotlin, focused on speed and a clean home-screen experience.
 - **[Rasa](https://github.com/bazidasi/Rasa)** — Offline, Persian-first speech-to-text for Windows.
 - **[Chat Area](https://github.com/bazidasi/chat-area)** — A clean AI chat client built with TypeScript.
-- **[Fariborz](https://github.com/bazidasi/fariborz)** — An Android widget for the Persian calendar, built with Kotlin.
+- **[Fariborz](https://github.com/bazidasi/fariborz-showcase)** — An Android widget for the Persian calendar, built with Kotlin.
 
 ## What I can help with
 
