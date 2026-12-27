@@ -10,6 +10,8 @@ My work spans web, mobile, and desktop apps, clean UI/UX, AI-powered features, a
 - **[Rasa](https://github.com/bazidasi/Rasa)** — Offline, Persian-first speech-to-text for Windows.
 - **[Chat Area](https://github.com/bazidasi/chat-area)** — A clean AI chat client built with TypeScript.
 - **[Fariborz](https://github.com/bazidasi/fariborz-showcase)** — An Android widget for the Persian calendar, built with Kotlin.
+- **[Rokh](https://github.com/bazidasi/rokh-launcher)** — A Windows game launcher with a neo-brutalist UI redesign, dark/light themes, and an icon-rail layout (fork of Kestrel Launcher).
+- **[Taranom](https://github.com/bazidasi/persian_tts)** — Offline Persian text-to-speech with voice cloning and a minimal black-and-white studio UI.
 
 ## What I can help with
 
