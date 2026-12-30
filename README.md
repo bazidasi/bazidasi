@@ -12,6 +12,7 @@ My work spans web, mobile, and desktop apps, clean UI/UX, AI-powered features, a
 - **[Fariborz](https://github.com/bazidasi/fariborz-showcase)** — An Android widget for the Persian calendar, built with Kotlin.
 - **[Rokh](https://github.com/bazidasi/rokh-launcher)** — A Windows game launcher with a neo-brutalist UI redesign, dark/light themes, and an icon-rail layout (fork of Kestrel Launcher).
 - **[Taranom](https://github.com/bazidasi/persian_tts)** — Offline Persian text-to-speech with voice cloning and a minimal black-and-white studio UI.
+- **[Adam Store](https://github.com/bazidasi/adam-store)** — A Windows app store for everyone worldwide, with a redesigned UI, icon-rail layout and dashboard (fork of Altair App Store; Persian among supported languages).
 
 ## Project gallery
 
@@ -20,8 +21,8 @@ My work spans web, mobile, and desktop apps, clean UI/UX, AI-powered features, a
 | [![Rokh before and after](https://raw.githubusercontent.com/bazidasi/rokh-launcher/main/docs/screenshots/before-after.png)](https://github.com/bazidasi/rokh-launcher) | [![Taranom studio](https://raw.githubusercontent.com/bazidasi/persian_tts/main/docs/taranom-studio.png)](https://github.com/bazidasi/persian_tts) |
 | **Fariborz** | **Rasa** |
 | [![Fariborz widgets](https://raw.githubusercontent.com/bazidasi/fariborz-showcase/main/assets/screenshot-01.png)](https://github.com/bazidasi/fariborz-showcase) | [![Rasa demo](https://raw.githubusercontent.com/bazidasi/Rasa/master/docs/screenshots/demo-dictation.png)](https://github.com/bazidasi/Rasa) |
-| **Kayumarz Launcher** | **Chat Area** |
-| [![Kayumarz preview](https://raw.githubusercontent.com/bazidasi/kayumarz-launcher/main/docs/screenshots/design-preview.png)](https://github.com/bazidasi/kayumarz-launcher) | [![Chat Area brand board](https://raw.githubusercontent.com/bazidasi/chat-area/master/docs/screenshots/brand-board.png)](https://github.com/bazidasi/chat-area) |
+| **Kayumarz Launcher** | **Adam Store** |
+| [![Kayumarz preview](https://raw.githubusercontent.com/bazidasi/kayumarz-launcher/main/docs/screenshots/design-preview.png)](https://github.com/bazidasi/kayumarz-launcher) | [![Adam Store dashboard](docs/adam-store-dashboard.png)](https://github.com/bazidasi/adam-store) |
 
 
 ## What I can help with
